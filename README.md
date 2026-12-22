@@ -2,11 +2,11 @@
 
 # 🤖 AI Agent Skills
 
-**1865 ready-to-use skills for Claude, Cursor, Antigravity & Muse**
+**1862 ready-to-use skills for Claude, Cursor, Antigravity & Muse**
 
 Discord bots · Security · Bug hunting · Design · Animation · Coding · DevOps
 
-![Skills](https://img.shields.io/badge/skills-1865-orange?style=for-the-badge)
+![Skills](https://img.shields.io/badge/skills-1862-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
 ![Format](https://img.shields.io/badge/format-SKILL.md-blue?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/prashuuu-dev/ai-agent-skills?style=for-the-badge)
@@ -47,8 +47,8 @@ Full setup for every tool → **[docs/INSTALL.md](docs/INSTALL.md)**
 
 | Category | Skills | Use for |
 |---|---:|---|
-| 🎮 [discord-community](discord-community/) | 147 | Discord bots, moderation, community |
-| 🛡️ [security-bug-hunting](security-bug-hunting/) | 281 | Pentesting, OWASP, bug bounty |
+| 🎮 [discord-community](discord-community/) | 146 | Discord bots, moderation, community |
+| 🛡️ [security-bug-hunting](security-bug-hunting/) | 280 | Pentesting, OWASP, bug bounty |
 | 🎨 [design-animation](design-animation/) | 348 | UI/UX, animation, 3D, motion |
 | 🧠 [ai-agents](ai-agents/) | 125 | Agents, prompts, MCP, workflows |
 | ⚙️ [backend-apis-databases](backend-apis-databases/) | 117 | APIs, databases, backend |
@@ -59,10 +59,10 @@ Full setup for every tool → **[docs/INSTALL.md](docs/INSTALL.md)**
 | 🎵 [music-audio](music-audio/) | 69 | Music bots, Lavalink, audio |
 | ✅ [testing-quality](testing-quality/) | 43 | Testing, QA, performance |
 | 📱 [mobile-android](mobile-android/) | 34 | Android, mobile apps |
-| 🏆 [esports-gaming](esports-gaming/) | 24 | Esports, tournaments, gaming |
+| 🏆 [esports-gaming](esports-gaming/) | 23 | Esports, tournaments, gaming |
 | 🗂️ [casual](casual/) | 321 | General & niche skills in sub-folders |
 
-**All 1865 skills in one list → [SKILLS.md](SKILLS.md)**
+**All 1862 skills in one list → [SKILLS.md](SKILLS.md)**
 
 ## 💡 Examples
 
@@ -93,7 +93,7 @@ Full setup for every tool → **[docs/INSTALL.md](docs/INSTALL.md)**
 
 **Which agents work?** Claude, Claude Code, Cursor, Antigravity, Muse, and any agent that reads Markdown instructions.
 
-**Do I need all 1865?** No. Take only the categories you use.
+**Do I need all 1862?** No. Take only the categories you use.
 
 **Can I contribute?** Yes → [CONTRIBUTING.md](CONTRIBUTING.md)
 

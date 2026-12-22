@@ -1,12 +1,12 @@
 ---
 name: lavalink-status-monitor
-description: Reference for gaurav87565/Lavalink-status (MIT, discord.js v14 Lavalink v4 status bot + web monitor, channel status updates, Render hosting + uptime ping). Use for the project node status owner-only monitoring.
+description: Reference for gaurav87565/Lavalink-status (MIT, discord.js v14 Lavalink v4 status bot + web monitor, channel status updates, Render hosting + uptime ping). Use for node status owner-only monitoring.
 ---
 
 # Lavalink status monitor
 
 ## Use for
-Reference for gaurav87565/Lavalink-status (MIT, discord.js v14 Lavalink v4 status bot + web monitor, channel status updates, Render hosting + uptime ping). Use for the project node status owner-only monitoring.
+Reference for gaurav87565/Lavalink-status (MIT, discord.js v14 Lavalink v4 status bot + web monitor, channel status updates, Render hosting + uptime ping). Use for node status owner-only monitoring.
 
 ## Best-version workflow
 1. Inspect existing commands, listeners, permissions and data model first; search by behaviour to avoid duplicate handlers.

@@ -129,7 +129,6 @@
 * Pillow Now Playing Cards - use for pillow Now Playing Cards: One template all cards; cache render; any font/symbol; Discord-dark clean
 * Poll System - use for one vote per user, edit vote, timed close, results after restart, anonymous option privacy
 * PrimeMusic patterns - use for reference for PonnalaShiva/PrimeMusic-Lavalink (MIT, discord.js Components V2, Riffy Lavalink client, music cards, live lyrics, song…
-* Quotient-Legacy (CycloneAddons) — esports bot reference - use for quotient-Legacy esports bot reference — scrims, tournaments, SS verification patterns for the project's the project / the project X…
 * Reaction Roles - use for persistent message, role hierarchy check, toggle vs add-only, cleanup deleted roles
 * Resend — transactional email API - use for resend transactional email API reference — verification, password reset, receipts, welcome emails. Free tier 3,000/month, 100/day. For…
 * Role Hierarchy Preflight - use for bot top role must be above target roles; Administrator does not bypass hierarchy; clear error, zero partial setup
@@ -321,7 +320,6 @@
 * ECC Skill Contribution Review Packet - use for prepare an ECC skill contribution for review by organizing repository, install-surface, cross-harness, validation, security, and commit…
 * Engagement-Scoping - use for establish and verify written authorization, target allowlists, exclusions, test limits, and
 * Esports Advanced Dashboard Ops Roles - use for esports Advanced Dashboard Ops Roles: management-only access; password hygiene; audit who edited; session expiry
-* Esports Advanced Idp Security - use for esports Advanced Idp Security: ID/password only to IGLs; channel lock after start; leak response; rotate room
 * File Upload Security - use for type/size validation server-side, random names, no execute, virus scan, signed URLs, SS image handling
 * Find unplanned issues - use for 'Audit and clean the Remotion GitHub masterplan hierarchy. Use when finding open issues that lack a masterplan ancestor, identifying…
 * Find-Security-Vulnerabilities-In-Code - use for find security vulnerabilities in a codebase or repository with Strix — a white-box AI
@@ -1461,7 +1459,6 @@
 * gamedev-esports-stats-tracking - use for practical guidance for gamedev-esports-stats-tracking work
 * Gaming Pc Build India - use for practical guidance for gaming pc build india work
 * Gaming Peripherals Guide - use for practical guidance for gaming peripherals guide work
-* IDP distribution - use for practical guidance for idp distribution work
 * Pitch tournament sponsorship - use for practical guidance for pitch tournament sponsorship work
 * Run esports community ops - use for practical guidance for run esports community ops work
 * Scrim management - use for practical guidance for scrim management work
