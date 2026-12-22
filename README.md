@@ -1,8 +1,8 @@
 # AI Agent Skills
 
-![Skills](https://img.shields.io/badge/skills-1877-orange) ![License](https://img.shields.io/badge/license-MIT-green) ![Agents](https://img.shields.io/badge/for-Claude%20%7C%20Cursor%20%7C%20Antigravity-blue)
+![Skills](https://img.shields.io/badge/skills-1876-orange) ![License](https://img.shields.io/badge/license-MIT-green) ![Agents](https://img.shields.io/badge/for-Claude%20%7C%20Cursor%20%7C%20Antigravity%20%7C%20Muse-blue)
 
-**1877 best AI agent skills for Claude, Muse, Cursor & Antigravity** — Discord bots, security, bug hunting, design, animation, coding, DevOps. Ready-to-use `SKILL.md` files, best-version rewrites (not copies): proven workflow, quality checklist, and cautions in every skill.
+**1876 best AI agent skills for Claude, Muse, Cursor & Antigravity** — Discord bots, security, bug hunting, design, animation, coding, DevOps. Ready-to-use `SKILL.md` files, best-version rewrites (not copies): proven workflow, quality checklist, and cautions in every skill.
 
 Keywords: ai agent skills, claude skills, agent skills, discord bot, bug hunting, security testing, prompt engineering, lavalink, esports.
 
@@ -23,7 +23,7 @@ Keywords: ai agent skills, claude skills, agent skills, discord bot, bug hunting
 | testing-quality | 43 | Testing, QA, performance |
 | mobile-android | 34 | Android, mobile apps |
 | esports-gaming | 32 | Esports, tournaments, gaming |
-| casual | 323 | General & niche skills in sub-folders |
+| casual | 322 | General & niche skills in sub-folders |
 
 ## Install
 
@@ -34,6 +34,13 @@ cp -r ai-agent-skills/discord-community/* ~/.muse/skills/   # example path — c
 ```
 
 Or use a single skill: open its folder, copy `SKILL.md` into your project, and point your agent at it.
+
+**Per tool:**
+- **Claude / Claude Code** — copy skill folders into your skills directory or paste `SKILL.md` into the chat/project instructions.
+- **Cursor** — add the `SKILL.md` content to `.muse/rules/` or reference it with `@` in chat.
+- **Antigravity** — copy skill folders into the workspace skills folder, or attach `SKILL.md` to the task.
+- **Muse** — copy into `~/workspace/custom-skills/<name>/SKILL.md`.
+- **Any other AI agent** — paste the `SKILL.md` as instructions; it is plain Markdown.
 
 ## How to use
 
