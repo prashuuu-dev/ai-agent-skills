@@ -863,7 +863,7 @@
 * Web-Design-Guidelines - use for review UI code for Web Interface Guidelines compliance. Use when asked to "review
 * Writing Remotion Documentation - use for guides for writing and editing Remotion documentation. Use when adding docs pages, editing MDX files in packages/docs, or writing…
 
-### Video & Media (96) — `video-media/`
+### Video & Media (94) — `video-media/`
 
 * 30-day content calendar - use for practical guidance for 30-day content calendar work
 * Ai Advanced Image Edit Consistency - use for ai Advanced Image Edit Consistency: reference photo identity; mask edits; style lock; reject AI look check
@@ -913,7 +913,6 @@
 * Local SEO - use for practical guidance for local seo work
 * Local Seo Google Business - use for practical guidance for local seo google business work
 * Manim-Video - use for build reusable Manim explainers for technical concepts, graphs, system diagrams, and
-* Market a local gaming zone - use for practical guidance for market a local gaming zone work
 * Marketing Analytics Ga4 - use for practical guidance for marketing analytics ga4 work
 * Mobile Camera Media Handling - use for practical guidance for mobile camera media handling work
 * Muse Video Editor workflow - use for practical guidance for muse video editor workflow work
@@ -936,7 +935,6 @@
 * Sitemap SEO check - use for /sitemap.xml then /sitemap_index.xml, help Google find pages. Source @tryzone.dev
 * Social-Graph-Ranker - use for weighted social-graph ranking for warm intro discovery, bridge scoring, and network
 * Social-Publisher - use for agent-driven scheduling and publishing of social media posts across 13 platforms via
-* SS Verification OCR - use for sS Verification OCR: the project SS exactly: strict team code; IGL uploads all; 4/4 follows; no Instagram connect
 * Twitch Youtube Live Growth - use for practical guidance for twitch youtube live growth work
 * Video Advanced Colour Grade Skin Tones - use for video Advanced Colour Grade Skin Tones: white balance first; skin tone protection; LUT strength; export colour space
 * Video Advanced Retention Editing - use for video Advanced Retention Editing: open loops; cut dead air; zoom punches; caption emphasis words
@@ -1442,26 +1440,20 @@
 * Whatsapp Advanced Quick Replies System - use for whatsapp Advanced Quick Replies System: saved replies library; personalise name; approval before send; do-not-touch contacts
 * WhatsApp Business catalog setup - use for practical guidance for whatsapp business catalog setup work
 
-### Esports & Gaming (32) — `esports-gaming/`
+### Esports & Gaming (24) — `esports-gaming/`
 
-* Business Advanced Gaming Zone Offers - use for business Advanced Gaming Zone Offers: off-peak offers; student pricing; group packs; no fake discounts
 * Dispute handling - use for practical guidance for dispute handling work
 * Esports Advanced Archive Season Data - use for esports Advanced Archive Season Data: season export; role cleanup; channel archive vs delete; stats retention
 * Esports Advanced Cheat Report Triage - use for esports Advanced Cheat Report Triage: evidence standards; no public accusation; ban list sharing ethics; appeal
 * Esports Advanced Client Handover Training - use for esports Advanced Client Handover Training: manager training doc; live checklist walkthrough; support window; rollback plan
-* Esports Advanced Group Divide Fairness - use for esports Advanced Group Divide Fairness: balanced group sizes; seeded split; rematch avoidance; publish divide proof
 * Esports Advanced Points Tiebreakers - use for esports Advanced Points Tiebreakers: WWCD tiebreak; kill tiebreak; head-to-head; publish rules upfront
 * Esports Advanced Prize Payout Tracking - use for esports Advanced Prize Payout Tracking: winner verification; UPI payout proof; tax note; public payout post
 * Esports Advanced Qualification Cutoffs - use for esports Advanced Qualification Cutoffs: top-N advance; cutoff announcement; reserve teams; tie at cutoff
 * Esports Advanced Referee Workflow - use for esports Advanced Referee Workflow: referee checklist; room creation; slot verification in lobby; incident log
 * Esports Advanced Registration Fraud Checks - use for esports Advanced Registration Fraud Checks: duplicate UID; same team re-register; fake screenshots; manual review queue
-* Esports Advanced Registration Open Announce - use for esports Advanced Registration Open Announce: ping role only; tourneyping discipline; open/close times IST; format link
-* Esports Advanced Result Screenshot Intake - use for esports Advanced Result Screenshot Intake: result format; placement+kills parse; dispute window; evidence retention
-* Esports Advanced Slot List Publishing - use for esports Advanced Slot List Publishing: confirmed list format; edit-in-place updates; no slot-count spam; pin latest
 * Esports Anti Cheat Policy - use for practical guidance for esports anti cheat policy work
 * Esports Broadcast Production - use for practical guidance for esports broadcast production work
 * Esports Caster Basics - use for practical guidance for esports caster basics work
-* Esports Channel Order - use for esports Channel Order: info updates schedule rules roadmap how-to-register ss-verify register-here confirmed-teams help-chat; SS off…
 * Esports Player Scouting - use for practical guidance for esports player scouting work
 * Esports Prize Distribution - use for practical guidance for esports prize distribution work
 * Esports Sponsorship Deck - use for practical guidance for esports sponsorship deck work
@@ -1472,10 +1464,8 @@
 * IDP distribution - use for practical guidance for idp distribution work
 * Pitch tournament sponsorship - use for practical guidance for pitch tournament sponsorship work
 * Run esports community ops - use for practical guidance for run esports community ops work
-* Scrim Management - use for scrim Management: T3/T2/T1; 12 slots max; first messages verified before tick; lock full
 * Scrim management - use for practical guidance for scrim management work
 * Tournament archive cleanup - use for practical guidance for tournament archive cleanup work
-* Tournament Slot Divide - use for tournament Slot Divide: Divide lock; already-divided check; balanced groups; remainder handling 0/1/11/12/13/25
 
 ### Business & Productivity (71) — `business-productivity/`
 
@@ -1691,7 +1681,7 @@ Kept for completeness, grouped in sub-folders. Grab these only when a project ne
 * Three.js-Shaders - use for custom GLSL vertex and fragment shaders: uniforms, varyings, shader chunks
 * threejs-shader-basics - use for practical guidance for threejs-shader-basics work
 
-### casual/general (170)
+### casual/general (169)
 
 * Anthropic Algorithmic Art - use for creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating…
 * Architecture-Decision-Records - use for capture architectural decisions as numbered ADR markdown files in docs/adr/ with
@@ -1811,7 +1801,6 @@ Kept for completeness, grouped in sub-folders. Grab these only when a project ne
 * Queue ops - use for practical guidance for queue ops work
 * Race Condition Hunting - use for race Condition Hunting: Concurrent clicks/submits; locks; atomic transitions; unique constraints
 * Rate Limit & Brute Force - use for login throttling, lockout/backoff, CAPTCHA after failures, alerting, no user enumeration
-* Registration Auto Open Close - use for registration Auto Open Close: IST schedule; manual override; unlock/lock channel; no slot-count messages
 * Remix Fullstack Patterns - use for practical guidance for remix fullstack patterns work
 * Repo-Scan - use for bootstrap pointer that installs the external repo-scan skill from a pinned, reviewable
 * Requesting Code Review - use for completing tasks, implementing major features, or before merging to verify work meets requirements

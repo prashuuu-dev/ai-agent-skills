@@ -2,11 +2,11 @@
 
 # 🤖 AI Agent Skills
 
-**1876 ready-to-use skills for Claude, Cursor, Antigravity & Muse**
+**1865 ready-to-use skills for Claude, Cursor, Antigravity & Muse**
 
 Discord bots · Security · Bug hunting · Design · Animation · Coding · DevOps
 
-![Skills](https://img.shields.io/badge/skills-1876-orange?style=for-the-badge)
+![Skills](https://img.shields.io/badge/skills-1865-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
 ![Format](https://img.shields.io/badge/format-SKILL.md-blue?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/prashuuu-dev/ai-agent-skills?style=for-the-badge)
@@ -53,16 +53,16 @@ Full setup for every tool → **[docs/INSTALL.md](docs/INSTALL.md)**
 | 🧠 [ai-agents](ai-agents/) | 125 | Agents, prompts, MCP, workflows |
 | ⚙️ [backend-apis-databases](backend-apis-databases/) | 117 | APIs, databases, backend |
 | 🌐 [web-frontend](web-frontend/) | 106 | Websites, dashboards, frontend |
-| 🎬 [video-media](video-media/) | 96 | Video, reels, media |
+| 🎬 [video-media](video-media/) | 94 | Video, reels, media |
 | ☁️ [devops-hosting](devops-hosting/) | 83 | Deploy, Docker, cloud, hosting |
 | 💼 [business-productivity](business-productivity/) | 71 | Business, freelancing, productivity |
 | 🎵 [music-audio](music-audio/) | 69 | Music bots, Lavalink, audio |
 | ✅ [testing-quality](testing-quality/) | 43 | Testing, QA, performance |
 | 📱 [mobile-android](mobile-android/) | 34 | Android, mobile apps |
-| 🏆 [esports-gaming](esports-gaming/) | 32 | Esports, tournaments, gaming |
-| 🗂️ [casual](casual/) | 322 | General & niche skills in sub-folders |
+| 🏆 [esports-gaming](esports-gaming/) | 24 | Esports, tournaments, gaming |
+| 🗂️ [casual](casual/) | 321 | General & niche skills in sub-folders |
 
-**All 1876 skills in one list → [SKILLS.md](SKILLS.md)**
+**All 1865 skills in one list → [SKILLS.md](SKILLS.md)**
 
 ## 💡 Examples
 
@@ -93,7 +93,7 @@ Full setup for every tool → **[docs/INSTALL.md](docs/INSTALL.md)**
 
 **Which agents work?** Claude, Claude Code, Cursor, Antigravity, Muse, and any agent that reads Markdown instructions.
 
-**Do I need all 1876?** No. Take only the categories you use.
+**Do I need all 1865?** No. Take only the categories you use.
 
 **Can I contribute?** Yes → [CONTRIBUTING.md](CONTRIBUTING.md)
 
