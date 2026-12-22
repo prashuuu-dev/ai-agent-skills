@@ -1,0 +1,39 @@
+name: New skill request
+description: Suggest a skill to add
+title: "[Skill] "
+labels: ["new-skill"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Skill name
+      placeholder: e.g. discord-ticket-system
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - discord-community
+        - security-bug-hunting
+        - design-animation
+        - ai-agents
+        - backend-apis-databases
+        - web-frontend
+        - video-media
+        - devops-hosting
+        - business-productivity
+        - music-audio
+        - testing-quality
+        - mobile-android
+        - esports-gaming
+        - casual
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What should it help with?
+    validations:
+      required: true

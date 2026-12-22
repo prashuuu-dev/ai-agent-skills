@@ -1,0 +1,21 @@
+name: Fix a skill
+description: Report a wrong or outdated skill
+title: "[Fix] "
+labels: ["fix"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill name / path
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: better
+    attributes:
+      label: Better workflow (if you know it)
